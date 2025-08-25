@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Realtime Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" aria-live="polite">
+    <section class="left">
+      <header>
+        <div>
+          <h1>Realtime Weather</h1>
+          <div class="small">Search by city name or use your location</div>
+        </div>
+      </header>
+
+      <div class="controls" style="margin-top:14px;">
+        <input id="searchInput" type="search" placeholder="Enter city (e.g. London)" aria-label="City name" />
+        <button id="searchBtn" class="primary" aria-label="Search weather">Search</button>
+        <button id="geoBtn" class="ghost" aria-label="Use my location">Use my location</button>
+      </div>
+
+      <div id="status" style="margin-top:16px;"></div>
+
+      <article id="result" style="margin-top:18px;">
+        <!-- dynamic content inserted here -->
+      </article>
+
+      <footer>
+        <div>Data source: OpenWeatherMap (Current Weather)</div>
+        <div style="margin-top:6px;">Tip: Replace the API key inside script.js with your OpenWeatherMap key. Don't commit it to public repos.</div>
+      </footer>
+    </section>
+
+    <aside class="right" id="sideCard" aria-hidden="true">
+      <div id="sideContent" style="width:100%; text-align:center;">
+        <div style="font-weight:700; font-size:16px;">No data yet</div>
+        <div class="small" style="margin-top:8px;">Search a city or allow geolocation</div>
+      </div>
+    </aside>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
